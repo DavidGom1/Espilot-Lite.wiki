@@ -1,8 +1,8 @@
 # WIKI TOPICS
 
-* # [🏠 TOP HOME](Home)
+# [🏠 TOP HOME](Home)
 
-* ## [🇪🇸 Home Español](Home-Español)
+## [🇪🇸 Home Español](Home-Español)
   * ### [👋 Introducción](Introducción)
   * ### [⚡ Hardware y conexiones](Hardware-y-conexiones)
   * ### [⚙️ Configuración](Configuración)
@@ -10,7 +10,7 @@
 
 <hr>
 
-* ## [🇺🇸 English Home](English-Home)
+## [🇺🇸 English Home](English-Home)
   * ### [👋 Introduction](Introduction-EN)
   * ### [⚡ Hardware & Connections](Hardware-Connections)
   * ### [⚙️ Configuration](Configuration-EN)
