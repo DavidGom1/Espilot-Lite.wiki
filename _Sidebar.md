@@ -1,6 +1,6 @@
 ### Navegación
 
 * [Wiki Español](Español)
-  *[Introducción](Español/Introduccion)
+  * [Introducción](Español/Introduccion)
 * [English Wiki](English)
   * [Introduction](English/Introduction)
