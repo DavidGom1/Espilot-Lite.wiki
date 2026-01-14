@@ -7,7 +7,11 @@
 ## [🇪🇸 Home Español](Home-Español)
 * ### [👋 Introducción](Introducción)
 * ### [⚡ Hardware y conexiones](Hardware-y-conexiones)
+  * [Alimentación](Alimentacion)
+  * [USB para lectura](Usb-para-lectura)
 * ### [⚙️ Configuración](Configuración)
+  * [Modo Wifi](Modo-Wifi)
+  * [Acceso al portal web](Acceso-al-portal-web)
 * ### [📥 Actualizar Firmware](Actualizar-Firmware)
 
 <hr>
