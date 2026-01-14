@@ -1,9 +1,9 @@
 ### WIKI TOPICS
 
-* [Home](Home Español)
+* [Home Español](Home-Español)
   * [Introducción](Introducción)
 
 <hr>
 
-* [English Wiki](English)
+* [English Home](English-Home)
   * [Introduction](Introduction)
