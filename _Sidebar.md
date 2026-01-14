@@ -1,6 +1,9 @@
-### Navegación
-
-* [Wiki Español](Español)
+### WIKI NAV
+<details>
+<summary>[Wiki Español](Español)</summary>
   * [Introducción](Español/Introduccion)
-* [English Wiki](English)
+</details>
+<details>
+<summary>[English Wiki](English)</summary>
   * [Introduction](English/Introduction)
+</details>
