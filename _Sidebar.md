@@ -3,13 +3,13 @@
 # [🏠 TOP HOME](Home)
 
 <hr>
-<details>
-<summary>## [🇪🇸 Home Español](Home-Español)</summary>
-* ### [👋 Introducción](Introducción)/
-* ### [⚡ Hardware y conexiones](Hardware-y-conexiones)/
-* ### [⚙️ Configuración](Configuración)/
-* ### [📥 Actualizar Firmware](Actualizar-Firmware)/
-</details>
+
+## [🇪🇸 Home Español](Home-Español)
+* ### [👋 Introducción](Introducción)
+* ### [⚡ Hardware y conexiones](Hardware-y-conexiones)
+* ### [⚙️ Configuración](Configuración)
+* ### [📥 Actualizar Firmware](Actualizar-Firmware)
+
 <hr>
 
 ## [🇺🇸 English Home](English-Home)
