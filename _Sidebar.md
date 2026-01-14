@@ -4,7 +4,7 @@
 
 <hr>
 <details>
-<sumarize>## [🇪🇸 Home Español](Home-Español)</sumarize>
+<summary>## [🇪🇸 Home Español](Home-Español)</summary>
 * ### [👋 Introducción](Introducción)
 * ### [⚡ Hardware y conexiones](Hardware-y-conexiones)
 * ### [⚙️ Configuración](Configuración)
