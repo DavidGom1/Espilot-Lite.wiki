@@ -21,4 +21,4 @@ Mirando el dispositivo **de frente** (con el logo de ESPilot visible arriba), el
 El puerto USB permite encender el dispositivo usando:
 * **Power Bank** portátil.
 * **Smartphone / Tablet:** Conectando un cable **USB-C a USB-C** directamente desde tu móvil.
-* **PC / Laptop:** (También habilita la transferencia de datos/flasheo).
+* **PC / Laptop:**
