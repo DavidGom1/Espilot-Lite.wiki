@@ -2,7 +2,7 @@
 
 * [🏠TOP HOME](Home)
 
-* [Home Español](Home-Español)
+* [🇪🇸 Home Español](Home-Español)
   * [👋 Introducción](Introducción)
   * [⚡ Hardware y conexiones](Hardware-y-conexiones)
   * [⚙️ Configuración](Configuración)
@@ -10,5 +10,5 @@
 
 <hr>
 
-* [English Home](English-Home)
+* [🇺🇸 English Home](English-Home)
   * [Introduction](Introduction)
