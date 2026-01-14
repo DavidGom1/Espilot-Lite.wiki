@@ -16,6 +16,7 @@ Puedes alimentar y configurar el dispositivo sin necesidad de conectar una bater
 <div align="center">
   <img width="350" alt="ESPilot Lite" src="https://github.com/DavidGom1/Espilot-Lite/blob/main/wiki-res/images/puerto-carga-se%C3%B1alado.jpg" style="max-width: 100%; border-radius: 20px; !important">
 </div>
+
 ### Ubicación del Puerto
 Mirando el dispositivo **de frente** (con el logo de ESPilot visible arriba), el puerto USB-C se encuentra en el **lateral derecho**.
 
