@@ -2,5 +2,5 @@
 
 Please select your language / Por favor selecciona tu idioma:
 
-### [🇺🇸 English Documentation](wiki/Introduction-EN)
-### [🇪🇸 Documentación en Español](wiki/Introduccion-ES)
+### [🇺🇸 English Documentation](wiki/Introduction)
+### [🇪🇸 Documentación en Español](wiki/Introduccion)
