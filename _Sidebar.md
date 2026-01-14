@@ -2,5 +2,5 @@
 
 * [Home](Home)
 * [Wikis](Wikis)
-  * [us English](wikis/introduction)
+  * [Introduction](Wikis/Introduction)
   * [es Español](es Español)
