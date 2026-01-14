@@ -1,7 +1,12 @@
 ### WIKI TOPICS
 
+* [🏠TOP HOME](Home)
+
 * [Home Español](Home-Español)
-  * [Introducción](Introducción)
+  * [👋 Introducción](Introducción)
+  * [⚡ Hardware y conexiones](Hardware-y-conexiones)
+  * [⚙️ Configuración](Configuración)
+  * [📥 Actualizar Firmware](Actualizar-Firmware)
 
 <hr>
 
