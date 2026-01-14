@@ -14,10 +14,7 @@ Para el funcionamiento normal, utiliza el conector de alta corriente integrado e
 ## 2. Alimentación Auxiliar (USB)
 Puedes alimentar y configurar el dispositivo sin necesidad de conectar una batería LiPo.
 <div align="center">
-  <img width="250" alt="ESPilot Lite" src="https://i.etsystatic.com/64052145/r/il/778e38/7648867725/il_794xN.7648867725_s74p.jpg" style="max-width: 100%; border-radius: 20px; !important">
-</div>
-<div align="center">
-![Puerto de carga señalizado](https://github.com/DavidGom1/Espilot-Lite/blob/main/wiki-res/images/puerto-carga-se%C3%B1alado.jpg)
+  <img width="250" alt="ESPilot Lite" src="https://github.com/DavidGom1/Espilot-Lite/blob/main/wiki-res/images/puerto-carga-se%C3%B1alado.jpg" style="max-width: 100%; border-radius: 20px; !important">
 </div>
 
 ### Ubicación del Puerto
