@@ -1,9 +1,9 @@
-### WIKI NAV
+### WIKI TOPICS
 <details>
 <summary>[Wiki Español](Español)</summary>
-[Introducción](Español/Introduccion)
+* [Introducción](Introduccion)
 </details>
 <details>
 <summary>[English Wiki](English)</summary>
-[Introduction](English/Introduction)
+* [Introduction](Introduction)
 </details>
