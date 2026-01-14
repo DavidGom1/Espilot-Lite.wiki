@@ -1,9 +1,5 @@
 ### WIKI TOPICS
-<details>
-<summary>[Wiki Español](Español)</summary>
-* [Introducción](Introduccion)
-</details>
-<details>
-<summary>[English Wiki](English)</summary>
-* [Introduction](Introduction)
-</details>
+* [Wiki Español](Español)
+  * [Introducción](Introduccion)
+* [English Wiki](English)
+  * [Introduction](Introduction)
