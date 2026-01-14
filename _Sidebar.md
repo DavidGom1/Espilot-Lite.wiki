@@ -9,6 +9,7 @@
 * ### [⚡ Hardware y conexiones](Hardware-y-conexiones)
   * [Alimentación](Alimentacion)
   * [USB para lectura](Usb-para-lectura)
+  * [Jack de señal](Jack-de-señal)
 * ### [⚙️ Configuración](Configuración)
   * [Modo Wifi](Modo-Wifi)
   * [Acceso al portal web](Acceso-al-portal-web)
