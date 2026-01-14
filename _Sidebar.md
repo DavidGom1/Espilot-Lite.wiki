@@ -1,6 +1,6 @@
 ### WIKI TOPICS
 
-* [🏠TOP HOME](Home)
+* [🏠 TOP HOME](Home)
 
 * [🇪🇸 Home Español](Home-Español)
   * [👋 Introducción](Introducción)
@@ -11,4 +11,7 @@
 <hr>
 
 * [🇺🇸 English Home](English-Home)
-  * [Introduction](Introduction)
+  * [👋 Introduction](Introduction-EN)
+  * [⚡ Hardware & Connections](Hardware-Connections)
+  * [⚙️ Configuration](Configuration-EN)
+  * [📥 Firmware Update](Firmware-Update)
